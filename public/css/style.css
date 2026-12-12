@@ -984,12 +984,10 @@ background: linear-gradient(90deg, rgb(246, 244, 244), white, rgb(246, 244, 244)
     50%     { transform: translateY(-12px); opacity: 1; }
 }
 
-
-
-
-
-
-
-
-
-
+/* Accessibility and fail-closed administrative placeholder */
+[hidden] { display: none !important; }
+:where(a, button):focus-visible { outline: 3px solid #ef4444; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  .wavesvg { display: none; }
+}
