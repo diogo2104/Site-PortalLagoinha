@@ -25,3 +25,7 @@ jobs:
           persist-credentials: false
       - name: Check JavaScript syntax
         run: node --check public/js/script.js
+      - name: Test resource checker
+        run: python3 -m unittest discover -s tests -p test_check_site.py
+      - name: Check local HTML resources
+        run: python3 scripts/check_site.py
