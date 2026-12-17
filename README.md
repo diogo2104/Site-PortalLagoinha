@@ -11,7 +11,13 @@ Projeto web desenvolvido para o Portal Lagoinha, com foco na apresentação de i
 HTML, CSS e JavaScript.
 
 ## Executar localmente
-Clone o repositório e abra `public/index.html` no navegador. Para testar navegação e recursos sob HTTP, utilize um servidor estático local apontando para `public/`.
+Na raiz do projeto, com Python 3 instalado:
+
+```sh
+python -m http.server 8000 --directory public
+```
+
+Abra http://localhost:8000. O portal é estático; não exige banco de dados.
 
 ## Estrutura
 - `public/index.html`: página inicial.
@@ -20,6 +26,10 @@ Clone o repositório e abra `public/index.html` no navegador. Para testar navega
 - `public/js/`: scripts.
 
 ## Estado e segurança
-Este repositório contém a interface web. A existência de uma tela de login não comprova autenticação segura no servidor; valide controle de acesso, formulários e tratamento de dados antes de disponibilizar áreas administrativas em produção. Não inclua segredos no JavaScript ou HTML público.
+Este repositório contém uma interface estática, sem os endpoints PHP de login/administração. Nesta revisão, a coleta de credenciais foi desabilitada e cookies/parâmetros de URL não concedem acesso administrativo. Qualquer implementação futura deve autenticar e autorizar no servidor. Não inclua segredos no JavaScript ou HTML público.
 
 **Autor:** Diogo Alessandro de Paula.
+
+## Verificação
+
+Execute `node --check public/js/script.js` e revise navegação, mídia e acessibilidade em navegador. Não há validação de autenticação real. A revisão permanece em branch separada até homologação.

@@ -10,26 +10,28 @@
 </head>
 <body>
 <div class="circle-logo"></div>
+<p class="access-notice"><a href="../../index.html">Voltar ao Portal Lagoinha</a> — interface demonstrativa.</p>
 <div class="container" id="container">
 
   <!-- LOGIN -->
   <div class="form-container sign-in">
-    <form action="login.php" method="POST">
-      <h2>Login</h2>
-      <input type="text" name="username" placeholder="Usuário" required>
-      <input type="password" name="password" placeholder="Senha" required>
-      <button type="submit">Entrar</button>
+    <form onsubmit="return false;">
+      <h2>Login indisponível</h2>
+      <p role="status">A área administrativa precisa de um servidor de autenticação. Não informe dados reais.</p>
+      <input type="text" name="username" placeholder="Usuário" required disabled aria-disabled="true">
+      <input type="password" name="password" placeholder="Senha" required disabled aria-disabled="true">
+      <button type="button" disabled>Entrar</button>
     </form>
   </div>
 
   <!-- CADASTRO -->
   <div class="form-container sign-up">
     <form onsubmit="return false;">
-      <h2>Cadastro</h2>
-      <input type="text" name="username" placeholder="Usuário" required>
-      <input type="email" name="email" placeholder="Email">
-      <input type="password" name="password" placeholder="Senha" required>
-      <button type="button" onclick="alert('Registro ainda não está funcionando.')">Registrar</button>
+      <h2>Cadastro indisponível</h2>
+      <input type="text" name="username" placeholder="Usuário" required disabled aria-disabled="true">
+      <input type="email" name="email" placeholder="Email" disabled aria-disabled="true">
+      <input type="password" name="password" placeholder="Senha" required disabled aria-disabled="true">
+      <button type="button" disabled>Registrar</button>
     </form>
   </div>
 
