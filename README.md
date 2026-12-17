@@ -1,5 +1,11 @@
 # Portal Lagoinha
 
+**Resumo técnico:** Portal estático de conteúdo local, com HTML, CSS e JavaScript.
+
+**Para revisão de código:** [Arquitetura](docs/architecture-overview.md) · [Segurança](SECURITY.md) · [Revisão em andamento](https://github.com/diogo2104/Site-PortalLagoinha/pull/2) · [CI](https://github.com/diogo2104/Site-PortalLagoinha/actions)
+
+**Validação (17/12/2026):** A revisão inclui verificação de referências HTML; navegação, mídia e acesso administrativo ainda exigem validação. As alterações do PR não equivalem a uma versão homologada.
+
 Projeto web desenvolvido para o Portal Lagoinha, com foco na apresentação de informações e conteúdos locais.
 
 ## Páginas identificadas
